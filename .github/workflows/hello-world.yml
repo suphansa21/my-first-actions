@@ -1,0 +1,14 @@
+name: My frist workflow
+
+on:
+push:
+branches:
+- main
+
+jobs:
+build:
+runs-on:ubuntu-iatest
+
+steps:
+- name:Say Hello
+run: echo "Hello, Github Actions!"
