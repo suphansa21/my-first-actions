@@ -10,5 +10,8 @@ build:
 runs-on:ubuntu-iatest
 
 steps:
+- name; Checkout repository
+  user:Actions/Checkout
+  
 - name:Say Hello
 run: echo "Hello, Github Actions!"
